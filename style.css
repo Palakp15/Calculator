@@ -1,0 +1,31 @@
+/* Calculator Container */
+.calculator {
+  width: 320px;
+}
+
+/* Display */
+.display {
+  min-height: 60px;
+  border-radius: 10px;
+  font-family: 'Courier New', monospace;
+  overflow-x: auto;
+}
+
+/* Grid for Buttons */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Buttons Styling */
+button {
+  height: 60px;
+  font-size: 1.3rem !important;
+  border-radius: 10px !important;
+}
+
+/* Zero Button spans two columns */
+.zero {
+  grid-column: span 2;
+}
